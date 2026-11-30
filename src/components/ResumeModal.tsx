@@ -235,7 +235,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '9.4px', color: '#1a1a1a' }}>
                       <span>Vagminepro Techno Pvt. Ltd., Delhi, India</span>
-                      <span>Joined 17 Aug 2026</span>
+                      <span>17 Aug 2026 - 16 Nov 2026</span>
                     </div>
                     <div style={{ fontSize: '9.4px', fontWeight: '700', color: '#000000', marginTop: '1px' }}>
                       Software Developer
@@ -413,7 +413,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                       </div>
                       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '8.8px', fontWeight: '700', color: '#6b21a8' }}>
                         <span>Vagminepro Techno Pvt. Ltd.</span>
-                        <span style={{ color: '#64748b', fontWeight: '500', fontSize: '8.2px' }}>Joined 17 Aug 2026 | Delhi</span>
+                        <span style={{ color: '#64748b', fontWeight: '500', fontSize: '8.2px' }}>17 Aug 2026 - 16 Nov 2026 | Delhi</span>
                       </div>
                       <ul style={{ margin: '3px 0 0 14px', padding: 0, fontSize: '8.6px', color: '#334155', lineHeight: '1.32' }}>
                         <li>Enterprise application modules, backend microservices, and workflows using .NET Core.</li>
