@@ -92,7 +92,7 @@ def generate_premium_pdf():
         {
             'role': 'SOFTWARE DEVELOPER',
             'company': 'Vagminepro Techno Pvt. Ltd.',
-            'date': 'Joined 17 Aug 2026 | Delhi, India',
+            'date': '17 Aug 2026 – 16 Nov 2026 | Delhi, India',
             'bullets': [
                 'Work on enterprise application modules, backend microservices, and cross-platform business workflows using .NET Core.',
                 'Contribute to REST API integration, scalable data pipelines, database architecture, and performance optimization.',

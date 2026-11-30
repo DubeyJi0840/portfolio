@@ -82,7 +82,7 @@ def generate_ats_pdf():
     experiences = [
         {
             'company': 'Vagminepro Techno Pvt. Ltd., Delhi, India',
-            'dates': 'Joined 17 Aug 2026',
+            'dates': '17 Aug 2026 – 16 Nov 2026',
             'role': 'Software Developer',
             'bullets': [
                 'Work on enterprise application modules, backend microservices, and cross-platform business workflows using .NET Core.',

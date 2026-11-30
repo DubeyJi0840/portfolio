@@ -144,7 +144,7 @@ export const experiences: Experience[] = [
     company: 'Vagminepro Techno Pvt. Ltd.',
     role: 'Software Developer',
     employmentType: 'Full-Time',
-    period: 'Joined 17 Aug 2026',
+    period: '17 Aug 2026 – 16 Nov 2026',
     location: 'Delhi, India',
     highlights: [
       'Spearheading development of enterprise cross-platform modules and business workflow architectures.',
